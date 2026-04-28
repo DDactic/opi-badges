@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="28">
+  <rect width="65" height="28" fill="#555"/>
+  <rect x="65" width="75" height="28" fill="#FFC107"/>
+  <g fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Geneva,sans-serif" font-size="10" font-weight="bold">
+    <text x="32" y="18" fill="#fff">OPI SCORE</text>
+    <text x="102" y="18" fill="#000000">73 (C)</text>
+  </g>
+</svg>
